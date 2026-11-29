@@ -6,9 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="b1d43cd6-3752-4d57-920a-71fd46870db5" name="更改" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/manifest.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/matchlib.js" beforeDir="false" afterPath="$PROJECT_DIR$/matchlib.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../football_frontend/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../football_frontend/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -108,7 +105,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.12573.27" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.202" />
       </set>
     </attachedChunks>
   </component>
@@ -131,7 +128,8 @@
       <workItem from="1792914771236" duration="35000" />
       <workItem from="1792914825966" duration="280000" />
       <workItem from="1794811758423" duration="5585000" />
-      <workItem from="1794965795473" duration="1657000" />
+      <workItem from="1794965795473" duration="5541000" />
+      <workItem from="1795923861199" duration="53000" />
     </task>
     <servers />
   </component>
